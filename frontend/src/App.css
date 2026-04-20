@@ -1,0 +1,71 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header */
+.header {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+/* About us page */
+.about-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.about-header {
+  background: #d84e55; /* RedBus red */
+  color: white;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.about-header h1 {
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+.about-header p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.about-section {
+  background: white;
+  margin-top: 25px;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.about-section h2 {
+  color: #d84e55;
+  margin-bottom: 12px;
+}
+
+.about-section p {
+  color: #444;
+  line-height: 1.6;
+}
+
+.about-section ul {
+  padding-left: 20px;
+}
+
+.about-section li {
+  margin-bottom: 8px;
+  color: #555;
+}

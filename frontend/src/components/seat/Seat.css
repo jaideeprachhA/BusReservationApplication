@@ -1,0 +1,102 @@
+.seat-container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.driver {
+  text-align: right;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.bus-layout {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.seat-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.seat {
+  width: 40px;
+  height: 40px;
+  margin: 4px;
+  border-radius: 6px;
+  border: 1px solid #999;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.seat:hover:not(.booked) {
+  border-color: #d84e55;
+}
+
+.seat.selected {
+  background: #d84e55;
+  color: #fff;
+  border-color: #d84e55;
+}
+
+.seat.booked {
+  background: #ccc;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.aisle {
+  width: 25px;
+}
+
+.legend {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px 0;
+  font-size: 13px;
+}
+
+.box {
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  margin-right: 6px;
+  border-radius: 3px;
+}
+
+.available {
+  border: 1px solid #999;
+}
+
+.selected {
+  background: #d84e55;
+}
+
+.booked {
+  background: #ccc;
+}
+
+.book-btn {
+  width: 100%;
+  padding: 10px;
+  background: #d84e55;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.book-btn:disabled {
+  background: #f2a5a8;
+  cursor: not-allowed;
+}
